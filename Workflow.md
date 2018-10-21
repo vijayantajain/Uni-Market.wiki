@@ -37,11 +37,11 @@ On your `feature-branch` write the features. Following the coding conventions li
 
 ### 3. Merge
 
-While you were working on your feature branch there is a possibility that someone else pushed to the `master`. Therefore you should then update your `local/master` with the code in step 1 and then merge it with your branch.
+While you were working on your feature branch there is a possibility that someone else pushed to the `staging`. Therefore you should then update your `local-staging` with the code in step 1 and then merge it with your branch.
 
-Type the following commands after updating your `local/master`.
+Type the following commands after updating your `local/staging`.
 
-> `git merge master`
+>`(on-your-feature-branch) git merge staging`
 
 
 ### 4. Test
