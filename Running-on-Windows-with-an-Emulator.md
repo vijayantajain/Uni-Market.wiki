@@ -1,0 +1,1 @@
+To start the android app, go the Uni-Market folder and type the command `react-native run-android`. If you get an error of `run-android` command not found, type the following `npm run android-windows` and it should run.
