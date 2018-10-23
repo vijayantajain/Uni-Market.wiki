@@ -18,7 +18,7 @@ Following are the steps to add a new feature and merge it to the existing branch
 5. Pull Request
 6. Code Review
 
-### Pull
+### 0. Pull
 
 Before you start coding, make sure your `local/dev` (the `dev` branch at your local machine) branch is up-to-date with the `origin/dev` (`dev` branch at GitHub). Therefore in your `dev` branch type the following command.
 
